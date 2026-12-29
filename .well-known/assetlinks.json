@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hakimchat.twa",
+        "sha256_cert_fingerprints": ["31:32:C4:C8:1C:5F:78:1F:39:8A:E7:6C:7B:81:6A:DE:25:C8:48:2E:AB:0B:49:07:44:09:79:D8:BC:A4:D6:FB"]
+      }
+    }]
